@@ -91,3 +91,5 @@ Copy that output into the `ANDROID_KEYSTORE_BASE64` secret.
 2. Run **Build signed Android release bundle** (or push a `v*` tag).
 3. Download the `app-release-bundle` artifact.
 4. Upload `app-release.aab` to Google Play Console.
+
+[Buy me a coffee](https://buymeacoffee.com/dhooksterm)
