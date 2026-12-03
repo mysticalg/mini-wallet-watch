@@ -93,3 +93,5 @@ Copy that output into the `ANDROID_KEYSTORE_BASE64` secret.
 4. Upload `app-release.aab` to Google Play Console.
 
 [Buy me a coffee](https://buymeacoffee.com/dhooksterm)
+
+Donate with crypto — Solana (SOL): `G7UcLGoFL8fMuJk1D2eHBCtX8sLYedLZygg4kmK9Kwuw`
